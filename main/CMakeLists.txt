@@ -75,6 +75,7 @@ set(COMPONENT_SRCS
 "touch/lispif_touch_extensions.c"
 "touch/touch_cst836u.c"
 "touch/touch_axs5106.c"
+"touch/touch_ft6x36.c"
 
 "display/lispif_disp_extensions.c"
 "display/disp_sh8501b.c"
@@ -138,6 +139,7 @@ set(COMPONENT_ADD_INCLUDEDIRS
 "hwconf/vesc/vbms_inf_sat"
 "hwconf/vesc/vbms_inf_mas"
 "hwconf/seeed"
+"hwconf/lilygo"
 
 "lispBM"
 "lispBM/include"
